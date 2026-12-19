@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\programming\\c#-project\\Number Guessing Game\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{78D31BF6-56F0-4636-AD9E-5664883CC2F3}|Number Guessing Game\\Number Guessing Game.csproj|f:\\programming\\c#-project\\number guessing game\\number guessing game\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78D31BF6-56F0-4636-AD9E-5664883CC2F3}|Number Guessing Game\\Number Guessing Game.csproj|solutionrelative:number guessing game\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\programming\\c#-project\\Number Guessing Game\\Number Guessing Game\\Program.cs",
+              "RelativeDocumentMoniker": "Number Guessing Game\\Program.cs",
+              "ToolTip": "F:\\programming\\c#-project\\Number Guessing Game\\Number Guessing Game\\Program.cs",
+              "RelativeToolTip": "Number Guessing Game\\Program.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAswC0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T10:38:01.65Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

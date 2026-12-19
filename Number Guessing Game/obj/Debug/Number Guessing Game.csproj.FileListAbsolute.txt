@@ -1,0 +1,7 @@
+F:\programming\c#-project\Number Guessing Game\Number Guessing Game\bin\Debug\Number Guessing Game.exe.config
+F:\programming\c#-project\Number Guessing Game\Number Guessing Game\bin\Debug\Number Guessing Game.exe
+F:\programming\c#-project\Number Guessing Game\Number Guessing Game\bin\Debug\Number Guessing Game.pdb
+F:\programming\c#-project\Number Guessing Game\Number Guessing Game\obj\Debug\Number Guessing Game.csproj.AssemblyReference.cache
+F:\programming\c#-project\Number Guessing Game\Number Guessing Game\obj\Debug\Number Guessing Game.csproj.CoreCompileInputs.cache
+F:\programming\c#-project\Number Guessing Game\Number Guessing Game\obj\Debug\Number Guessing Game.exe
+F:\programming\c#-project\Number Guessing Game\Number Guessing Game\obj\Debug\Number Guessing Game.pdb
